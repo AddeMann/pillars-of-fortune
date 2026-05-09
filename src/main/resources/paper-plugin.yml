@@ -1,0 +1,6 @@
+name: FortuneMC
+version: '1.0'
+main: com.cubedcraft.fortuneMC.FortuneMC
+api-version: '1.21'
+prefix: Core
+authors: [ Adrian ]
